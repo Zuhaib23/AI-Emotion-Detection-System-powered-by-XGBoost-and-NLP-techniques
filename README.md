@@ -67,22 +67,22 @@ python -m nltk.downloader vader_lexicon
 User enters:
 
 > *"I adore everything about you"*
-<img width="885" height="305" alt="pic 1" src="https://github.com/user-attachments/assets/778230d1-5395-4e03-880e-993c2a55833c" />
+<img width="600" height="250" alt="pic 1" src="https://github.com/user-attachments/assets/778230d1-5395-4e03-880e-993c2a55833c" />
 
 
 ### 🔹 Prediction Card
 
-<img width="534" height="188" alt="pic 2" src="https://github.com/user-attachments/assets/77c9df83-49c2-4949-8a5d-0ccc80dbd3ee" />
+<img width="600" height="250" alt="pic 2" src="https://github.com/user-attachments/assets/77c9df83-49c2-4949-8a5d-0ccc80dbd3ee" />
 
 
 ### 🔹 Confidence Progress Bar
 
-<img width="830" height="290" alt="pic 3" src="https://github.com/user-attachments/assets/d71acc95-de30-47cb-bfbe-7c789ff83d0c" />
+<img width="600" height="250" alt="pic 3" src="https://github.com/user-attachments/assets/d71acc95-de30-47cb-bfbe-7c789ff83d0c" />
 
 
 ### 🔹 Emotion Distribution Pills
 
-<img width="713" height="148" alt="pic 4" src="https://github.com/user-attachments/assets/c8abdd2f-4f6b-475d-8c5f-bfde85faab76" />
+<img width="600" height="250" alt="pic 4" src="https://github.com/user-attachments/assets/c8abdd2f-4f6b-475d-8c5f-bfde85faab76" />
 
 
 ---
@@ -92,7 +92,7 @@ User enters:
 Run the Jupyter Notebook:
 
 ```bash
-jupyter notebook emotion_detection.ipynb
+jupyter notebook AI_Emotion_detection_system.ipynb
 ```
 
 or open in **Google Colab**:
@@ -126,7 +126,4 @@ This project is licensed under the MIT License.
 
 ✨ *Made with ❤️ using Python, XGBoost & NLP*
 
-```
 
-
-```
